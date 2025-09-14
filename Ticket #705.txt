@@ -1,0 +1,6 @@
+class Student: 
+    def __init__(self, id, grades):
+        self.grades = grades
+        self.id = id
+    def gpa(self): 
+        return sum(self.grades)/len(self.grades)

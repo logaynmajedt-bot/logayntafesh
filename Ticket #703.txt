@@ -1,0 +1,6 @@
+students = {
+    "Ali": {"id":101},
+    "Sara": {"id":102},
+    "Omar": {"id":103}
+    }
+print(students["Sara"]["id"])
